@@ -1,21 +1,21 @@
 Scan the Network:
 
-
+![nmap scan:](Images/PX_scan.png)
 
 We try listing SMB Shares:
 
-`<image>`
+![Sharelisting](Images/PX_ShareListing.png)
 
 
 We try connecting to the given share:
 
-`<image>`
+![ShareContent](Images/PX_SMBShareContent.png)
 
 
 We download all the files in the connected share.
 
 
-`<image>`
+![ITOnboarding](Images/PX_IT-Onboarding.png)
 
 The above tells us that the share we initially connected to processes files. So a Powershell script to get authentication material can be used.
 
